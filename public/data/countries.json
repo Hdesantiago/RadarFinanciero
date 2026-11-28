@@ -1,5 +1,5 @@
 {
-  "generadoEn": "2026-11-28T07:10:43.197Z",
+  "generadoEn": "2026-11-28T19:52:22.451Z",
   "paises": [
     {
       "pais": "Estados Unidos",
@@ -27,12 +27,12 @@
     {
       "pais": "Zona euro",
       "region": "Zona euro",
-      "total": 30,
+      "total": 27,
       "categorias": [
         "Bancos centrales",
         "Riesgo sistémico"
       ],
-      "ultimaNoticia": "2026-11-27T14:00:00.000Z"
+      "ultimaNoticia": "2026-11-28T08:00:00.000Z"
     },
     {
       "pais": "Japón",
