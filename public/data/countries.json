@@ -1,5 +1,5 @@
 {
-  "generadoEn": "2026-11-28T19:52:22.451Z",
+  "generadoEn": "2026-11-29T06:42:25.073Z",
   "paises": [
     {
       "pais": "Estados Unidos",
@@ -25,6 +25,15 @@
       "ultimaNoticia": "2026-11-27T20:54:30.278Z"
     },
     {
+      "pais": "Japón",
+      "region": "Asia",
+      "total": 33,
+      "categorias": [
+        "Endeudamiento público"
+      ],
+      "ultimaNoticia": "2026-11-29T06:35:53.526Z"
+    },
+    {
       "pais": "Zona euro",
       "region": "Zona euro",
       "total": 27,
@@ -33,15 +42,6 @@
         "Riesgo sistémico"
       ],
       "ultimaNoticia": "2026-11-28T08:00:00.000Z"
-    },
-    {
-      "pais": "Japón",
-      "region": "Asia",
-      "total": 27,
-      "categorias": [
-        "Endeudamiento público"
-      ],
-      "ultimaNoticia": "2026-11-27T07:36:33.519Z"
     },
     {
       "pais": "Global",

@@ -1,13 +1,13 @@
 {
-  "generadoEn": "2026-11-28T19:52:22.452Z",
+  "generadoEn": "2026-11-29T06:42:25.073Z",
   "categorias": [
+    {
+      "categoria": "Endeudamiento público",
+      "total": 62
+    },
     {
       "categoria": "Bancos centrales",
       "total": 57
-    },
-    {
-      "categoria": "Endeudamiento público",
-      "total": 56
     },
     {
       "categoria": "Regulación financiera",
