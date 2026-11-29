@@ -1,5 +1,5 @@
 {
-  "generadoEn": "2026-11-29T06:42:25.073Z",
+  "generadoEn": "2026-11-29T20:19:26.536Z",
   "paises": [
     {
       "pais": "Estados Unidos",
@@ -36,7 +36,7 @@
     {
       "pais": "Zona euro",
       "region": "Zona euro",
-      "total": 27,
+      "total": 24,
       "categorias": [
         "Bancos centrales",
         "Riesgo sistémico"
@@ -46,11 +46,10 @@
     {
       "pais": "Global",
       "region": "Global",
-      "total": 7,
+      "total": 6,
       "categorias": [
         "Finanzas corporativas",
-        "Bancos centrales",
-        "Riesgo sistémico"
+        "Bancos centrales"
       ],
       "ultimaNoticia": "2026-11-23T14:25:00.000Z"
     },
