@@ -1,10 +1,10 @@
 {
-  "generadoEn": "2026-11-29T20:19:26.536Z",
+  "generadoEn": "2026-11-30T07:22:28.324Z",
   "paises": [
     {
       "pais": "Estados Unidos",
       "region": "Estados Unidos",
-      "total": 45,
+      "total": 38,
       "categorias": [
         "Bancos centrales",
         "Regulación financiera",
@@ -46,7 +46,7 @@
     {
       "pais": "Global",
       "region": "Global",
-      "total": 6,
+      "total": 5,
       "categorias": [
         "Finanzas corporativas",
         "Bancos centrales"
@@ -61,6 +61,15 @@
         "Bancos centrales"
       ],
       "ultimaNoticia": "2024-07-09T21:09:55.000Z"
+    },
+    {
+      "pais": "Italia",
+      "region": "Global",
+      "total": 1,
+      "categorias": [
+        "Bancos centrales"
+      ],
+      "ultimaNoticia": "2024-07-09T17:27:35.000Z"
     }
   ]
 }
