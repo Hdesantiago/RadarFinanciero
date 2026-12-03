@@ -1,13 +1,13 @@
 {
-  "generadoEn": "2026-12-02T01:51:51.297Z",
+  "generadoEn": "2026-12-03T06:49:14.020Z",
   "categorias": [
     {
       "categoria": "Endeudamiento público",
-      "total": 64
+      "total": 71
     },
     {
       "categoria": "Bancos centrales",
-      "total": 57
+      "total": 60
     },
     {
       "categoria": "Regulación financiera",
@@ -20,6 +20,10 @@
     {
       "categoria": "Riesgo sistémico",
       "total": 2
+    },
+    {
+      "categoria": "Bonos soberanos",
+      "total": 1
     },
     {
       "categoria": "Crisis de deuda soberana",
