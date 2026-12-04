@@ -1,5 +1,5 @@
 {
-  "generadoEn": "2026-12-03T06:49:14.020Z",
+  "generadoEn": "2026-12-04T07:46:56.359Z",
   "paises": [
     {
       "pais": "Estados Unidos",
@@ -25,18 +25,18 @@
     {
       "pais": "Francia",
       "region": "Global",
-      "total": 37,
+      "total": 39,
       "categorias": [
         "Bancos centrales",
         "Endeudamiento público",
         "Crisis de deuda soberana"
       ],
-      "ultimaNoticia": "2026-12-03T06:42:09.681Z"
+      "ultimaNoticia": "2026-12-04T07:40:09.787Z"
     },
     {
       "pais": "Zona euro",
       "region": "Zona euro",
-      "total": 31,
+      "total": 30,
       "categorias": [
         "Bancos centrales",
         "Bonos soberanos",
