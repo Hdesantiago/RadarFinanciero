@@ -1,13 +1,13 @@
 {
-  "generadoEn": "2026-12-06T06:49:43.677Z",
+  "generadoEn": "2026-12-06T20:15:02.101Z",
   "fuentes": [
     {
       "id": "gdelt",
       "nombre": "GDELT Project",
       "estado": "ok",
       "registros": 0,
-      "errores": 16,
-      "ultimaRespuesta": "2026-12-06T06:49:41.866Z",
+      "errores": 15,
+      "ultimaRespuesta": "2026-12-06T20:15:00.605Z",
       "detalleErrores": [
         {
           "fuente": "gdelt",
@@ -21,18 +21,18 @@
         },
         {
           "fuente": "gdelt",
-          "tema": "deuda-japon",
-          "error": "HTTP 429 Too Many Requests"
-        },
-        {
-          "fuente": "gdelt",
           "tema": "deficit-fiscal-europeo",
-          "error": "HTTP 429 Too Many Requests"
+          "error": "Unexpected token 'B', \"Boolean OR\"... is not valid JSON"
         },
         {
           "fuente": "gdelt",
           "tema": "crisis-bancaria",
           "error": "Unexpected token 'Q', \"Queries co\"... is not valid JSON"
+        },
+        {
+          "fuente": "gdelt",
+          "tema": "bonos-soberanos",
+          "error": "fetch failed"
         }
       ]
     },
@@ -41,28 +41,28 @@
       "nombre": "Reserva Federal de EE. UU.",
       "estado": "ok",
       "registros": 20,
-      "ultimaRespuesta": "2026-12-06T06:49:41.942Z"
+      "ultimaRespuesta": "2026-12-06T20:15:00.754Z"
     },
     {
       "id": "bce",
       "nombre": "Banco Central Europeo",
       "estado": "ok",
       "registros": 15,
-      "ultimaRespuesta": "2026-12-06T06:49:42.649Z"
+      "ultimaRespuesta": "2026-12-06T20:15:01.196Z"
     },
     {
       "id": "bis",
       "nombre": "Bank for International Settlements",
       "estado": "ok",
       "registros": 10,
-      "ultimaRespuesta": "2026-12-06T06:49:43.529Z"
+      "ultimaRespuesta": "2026-12-06T20:15:01.896Z"
     },
     {
       "id": "sec",
       "nombre": "Comisión de Bolsa y Valores de EE. UU. (SEC)",
       "estado": "ok",
       "registros": 25,
-      "ultimaRespuesta": "2026-12-06T06:49:43.636Z"
+      "ultimaRespuesta": "2026-12-06T20:15:02.065Z"
     }
   ]
 }
