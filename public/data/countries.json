@@ -1,17 +1,17 @@
 {
-  "generadoEn": "2026-12-07T07:19:53.059Z",
+  "generadoEn": "2026-12-08T01:45:54.057Z",
   "paises": [
     {
       "pais": "Estados Unidos",
       "region": "Estados Unidos",
-      "total": 46,
+      "total": 45,
       "categorias": [
-        "Bancos centrales",
         "Regulación financiera",
+        "Bancos centrales",
         "Finanzas corporativas",
         "Endeudamiento público"
       ],
-      "ultimaNoticia": "2026-12-04T21:30:00.000Z"
+      "ultimaNoticia": "2026-12-07T17:58:00.000Z"
     },
     {
       "pais": "Japón",
@@ -36,7 +36,7 @@
     {
       "pais": "Zona euro",
       "region": "Zona euro",
-      "total": 29,
+      "total": 28,
       "categorias": [
         "Bancos centrales",
         "Bonos soberanos",
@@ -47,12 +47,12 @@
     {
       "pais": "Global",
       "region": "Global",
-      "total": 5,
+      "total": 6,
       "categorias": [
-        "Finanzas corporativas",
-        "Bancos centrales"
+        "Bancos centrales",
+        "Finanzas corporativas"
       ],
-      "ultimaNoticia": "2026-11-23T14:25:00.000Z"
+      "ultimaNoticia": "2026-12-07T11:55:00.000Z"
     },
     {
       "pais": "Alemania",
