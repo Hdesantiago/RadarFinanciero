@@ -1,13 +1,13 @@
 {
-  "generadoEn": "2026-12-08T01:45:54.058Z",
+  "generadoEn": "2026-12-08T18:02:46.336Z",
   "fuentes": [
     {
       "id": "gdelt",
       "nombre": "GDELT Project",
       "estado": "ok",
-      "registros": 0,
+      "registros": 1,
       "errores": 15,
-      "ultimaRespuesta": "2026-12-08T01:45:52.208Z",
+      "ultimaRespuesta": "2026-12-08T18:02:44.622Z",
       "detalleErrores": [
         {
           "fuente": "gdelt",
@@ -16,8 +16,8 @@
         },
         {
           "fuente": "gdelt",
-          "tema": "deuda-japon",
-          "error": "fetch failed"
+          "tema": "deuda-francia",
+          "error": "HTTP 429 Too Many Requests"
         },
         {
           "fuente": "gdelt",
@@ -32,7 +32,7 @@
         {
           "fuente": "gdelt",
           "tema": "bonos-soberanos",
-          "error": "fetch failed"
+          "error": "HTTP 429 Too Many Requests"
         }
       ]
     },
@@ -41,28 +41,28 @@
       "nombre": "Reserva Federal de EE. UU.",
       "estado": "ok",
       "registros": 20,
-      "ultimaRespuesta": "2026-12-08T01:45:52.310Z"
+      "ultimaRespuesta": "2026-12-08T18:02:44.683Z"
     },
     {
       "id": "bce",
       "nombre": "Banco Central Europeo",
       "estado": "ok",
       "registros": 15,
-      "ultimaRespuesta": "2026-12-08T01:45:52.893Z"
+      "ultimaRespuesta": "2026-12-08T18:02:45.353Z"
     },
     {
       "id": "bis",
       "nombre": "Bank for International Settlements",
       "estado": "ok",
       "registros": 10,
-      "ultimaRespuesta": "2026-12-08T01:45:53.854Z"
+      "ultimaRespuesta": "2026-12-08T18:02:46.217Z"
     },
     {
       "id": "sec",
       "nombre": "Comisión de Bolsa y Valores de EE. UU. (SEC)",
       "estado": "ok",
       "registros": 25,
-      "ultimaRespuesta": "2026-12-08T01:45:54.018Z"
+      "ultimaRespuesta": "2026-12-08T18:02:46.297Z"
     }
   ]
 }
