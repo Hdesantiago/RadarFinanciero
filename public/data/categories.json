@@ -1,24 +1,24 @@
 {
-  "generadoEn": "2026-12-08T18:02:46.336Z",
+  "generadoEn": "2026-12-09T03:39:07.761Z",
   "categorias": [
     {
       "categoria": "Endeudamiento público",
-      "total": 75
+      "total": 72
     },
     {
       "categoria": "Bancos centrales",
-      "total": 59
+      "total": 58
     },
     {
       "categoria": "Regulación financiera",
       "total": 23
     },
     {
-      "categoria": "Finanzas corporativas",
-      "total": 2
+      "categoria": "Riesgo sistémico",
+      "total": 3
     },
     {
-      "categoria": "Riesgo sistémico",
+      "categoria": "Finanzas corporativas",
       "total": 2
     },
     {

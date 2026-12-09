@@ -1,38 +1,38 @@
 {
-  "generadoEn": "2026-12-08T18:02:46.336Z",
+  "generadoEn": "2026-12-09T03:39:07.761Z",
   "fuentes": [
     {
       "id": "gdelt",
       "nombre": "GDELT Project",
       "estado": "ok",
-      "registros": 1,
-      "errores": 15,
-      "ultimaRespuesta": "2026-12-08T18:02:44.622Z",
+      "registros": 0,
+      "errores": 16,
+      "ultimaRespuesta": "2026-12-09T03:39:00.197Z",
       "detalleErrores": [
         {
           "fuente": "gdelt",
           "tema": "crisis-deuda-soberana",
-          "error": "HTTP 429 Too Many Requests"
+          "error": "fetch failed"
         },
         {
           "fuente": "gdelt",
           "tema": "deuda-francia",
-          "error": "HTTP 429 Too Many Requests"
+          "error": "fetch failed"
+        },
+        {
+          "fuente": "gdelt",
+          "tema": "deuda-japon",
+          "error": "fetch failed"
         },
         {
           "fuente": "gdelt",
           "tema": "deficit-fiscal-europeo",
-          "error": "HTTP 429 Too Many Requests"
+          "error": "fetch failed"
         },
         {
           "fuente": "gdelt",
           "tema": "crisis-bancaria",
-          "error": "Unexpected token 'Q', \"Queries co\"... is not valid JSON"
-        },
-        {
-          "fuente": "gdelt",
-          "tema": "bonos-soberanos",
-          "error": "HTTP 429 Too Many Requests"
+          "error": "fetch failed"
         }
       ]
     },
@@ -41,28 +41,28 @@
       "nombre": "Reserva Federal de EE. UU.",
       "estado": "ok",
       "registros": 20,
-      "ultimaRespuesta": "2026-12-08T18:02:44.683Z"
+      "ultimaRespuesta": "2026-12-09T03:39:00.389Z"
     },
     {
       "id": "bce",
       "nombre": "Banco Central Europeo",
       "estado": "ok",
       "registros": 15,
-      "ultimaRespuesta": "2026-12-08T18:02:45.353Z"
+      "ultimaRespuesta": "2026-12-09T03:39:01.149Z"
     },
     {
       "id": "bis",
       "nombre": "Bank for International Settlements",
       "estado": "ok",
       "registros": 10,
-      "ultimaRespuesta": "2026-12-08T18:02:46.217Z"
+      "ultimaRespuesta": "2026-12-09T03:39:07.603Z"
     },
     {
       "id": "sec",
       "nombre": "Comisión de Bolsa y Valores de EE. UU. (SEC)",
       "estado": "ok",
       "registros": 25,
-      "ultimaRespuesta": "2026-12-08T18:02:46.297Z"
+      "ultimaRespuesta": "2026-12-09T03:39:07.729Z"
     }
   ]
 }

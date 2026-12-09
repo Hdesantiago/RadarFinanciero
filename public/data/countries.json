@@ -1,5 +1,5 @@
 {
-  "generadoEn": "2026-12-08T18:02:46.335Z",
+  "generadoEn": "2026-12-09T03:39:07.761Z",
   "paises": [
     {
       "pais": "Estados Unidos",
@@ -25,7 +25,7 @@
     {
       "pais": "Francia",
       "region": "Global",
-      "total": 39,
+      "total": 36,
       "categorias": [
         "Bancos centrales",
         "Endeudamiento público",
@@ -47,12 +47,13 @@
     {
       "pais": "Global",
       "region": "Global",
-      "total": 6,
+      "total": 7,
       "categorias": [
+        "Riesgo sistémico",
         "Bancos centrales",
         "Finanzas corporativas"
       ],
-      "ultimaNoticia": "2026-12-07T11:55:00.000Z"
+      "ultimaNoticia": "2026-12-08T18:25:00.000Z"
     },
     {
       "pais": "Alemania",
@@ -62,15 +63,6 @@
         "Bancos centrales"
       ],
       "ultimaNoticia": "2024-07-09T21:09:55.000Z"
-    },
-    {
-      "pais": "Italia",
-      "region": "Global",
-      "total": 1,
-      "categorias": [
-        "Bancos centrales"
-      ],
-      "ultimaNoticia": "2024-07-09T17:27:35.000Z"
     }
   ]
 }
