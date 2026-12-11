@@ -1,5 +1,5 @@
 {
-  "generadoEn": "2026-12-10T13:57:11.561Z",
+  "generadoEn": "2026-12-11T09:08:40.389Z",
   "paises": [
     {
       "pais": "Estados Unidos",
@@ -11,7 +11,7 @@
         "Finanzas corporativas",
         "Endeudamiento público"
       ],
-      "ultimaNoticia": "2026-12-09T19:00:00.000Z"
+      "ultimaNoticia": "2026-12-10T16:45:00.000Z"
     },
     {
       "pais": "Japón",
@@ -23,25 +23,25 @@
       "ultimaNoticia": "2026-12-08T17:56:20.842Z"
     },
     {
+      "pais": "Francia",
+      "region": "Global",
+      "total": 30,
+      "categorias": [
+        "Bancos centrales",
+        "Endeudamiento público"
+      ],
+      "ultimaNoticia": "2026-12-04T07:40:09.787Z"
+    },
+    {
       "pais": "Zona euro",
       "region": "Zona euro",
-      "total": 31,
+      "total": 29,
       "categorias": [
         "Bancos centrales",
         "Bonos soberanos",
         "Riesgo sistémico"
       ],
       "ultimaNoticia": "2026-12-10T07:00:00.000Z"
-    },
-    {
-      "pais": "Francia",
-      "region": "Global",
-      "total": 31,
-      "categorias": [
-        "Bancos centrales",
-        "Endeudamiento público"
-      ],
-      "ultimaNoticia": "2026-12-04T07:40:09.787Z"
     },
     {
       "pais": "Global",
