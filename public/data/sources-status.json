@@ -1,38 +1,38 @@
 {
-  "generadoEn": "2026-12-13T12:42:32.281Z",
+  "generadoEn": "2026-12-14T07:39:40.583Z",
   "fuentes": [
     {
       "id": "gdelt",
       "nombre": "GDELT Project",
       "estado": "ok",
-      "registros": 1,
-      "errores": 15,
-      "ultimaRespuesta": "2026-12-13T12:42:30.743Z",
+      "registros": 0,
+      "errores": 16,
+      "ultimaRespuesta": "2026-12-14T07:39:38.762Z",
       "detalleErrores": [
         {
           "fuente": "gdelt",
           "tema": "crisis-deuda-soberana",
-          "error": "Unexpected token 'Q', \"Queries co\"... is not valid JSON"
+          "error": "fetch failed"
+        },
+        {
+          "fuente": "gdelt",
+          "tema": "deuda-francia",
+          "error": "HTTP 429 Too Many Requests"
         },
         {
           "fuente": "gdelt",
           "tema": "deuda-japon",
-          "error": "HTTP 429 Too Many Requests"
+          "error": "fetch failed"
         },
         {
           "fuente": "gdelt",
           "tema": "deficit-fiscal-europeo",
-          "error": "HTTP 429 Too Many Requests"
+          "error": "Unexpected token 'B', \"Boolean OR\"... is not valid JSON"
         },
         {
           "fuente": "gdelt",
           "tema": "crisis-bancaria",
-          "error": "HTTP 429 Too Many Requests"
-        },
-        {
-          "fuente": "gdelt",
-          "tema": "bonos-soberanos",
-          "error": "fetch failed"
+          "error": "Unexpected token 'Q', \"Queries co\"... is not valid JSON"
         }
       ]
     },
@@ -41,28 +41,28 @@
       "nombre": "Reserva Federal de EE. UU.",
       "estado": "ok",
       "registros": 20,
-      "ultimaRespuesta": "2026-12-13T12:42:30.802Z"
+      "ultimaRespuesta": "2026-12-14T07:39:38.819Z"
     },
     {
       "id": "bce",
       "nombre": "Banco Central Europeo",
       "estado": "ok",
       "registros": 15,
-      "ultimaRespuesta": "2026-12-13T12:42:31.385Z"
+      "ultimaRespuesta": "2026-12-14T07:39:39.609Z"
     },
     {
       "id": "bis",
       "nombre": "Bank for International Settlements",
       "estado": "ok",
       "registros": 10,
-      "ultimaRespuesta": "2026-12-13T12:42:32.196Z"
+      "ultimaRespuesta": "2026-12-14T07:39:40.441Z"
     },
     {
       "id": "sec",
       "nombre": "Comisión de Bolsa y Valores de EE. UU. (SEC)",
       "estado": "ok",
       "registros": 25,
-      "ultimaRespuesta": "2026-12-13T12:42:32.251Z"
+      "ultimaRespuesta": "2026-12-14T07:39:40.550Z"
     }
   ]
 }
