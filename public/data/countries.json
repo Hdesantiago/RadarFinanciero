@@ -1,5 +1,5 @@
 {
-  "generadoEn": "2026-12-17T22:02:10.420Z",
+  "generadoEn": "2026-12-18T00:33:37.032Z",
   "paises": [
     {
       "pais": "Estados Unidos",
@@ -35,7 +35,7 @@
     {
       "pais": "Francia",
       "region": "Global",
-      "total": 29,
+      "total": 27,
       "categorias": [
         "Bancos centrales",
         "Endeudamiento público"
@@ -45,7 +45,7 @@
     {
       "pais": "Global",
       "region": "Global",
-      "total": 10,
+      "total": 12,
       "categorias": [
         "Bancos centrales",
         "Riesgo sistémico",
