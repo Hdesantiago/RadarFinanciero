@@ -1,5 +1,5 @@
 {
-  "generadoEn": "2026-12-20T12:20:49.583Z",
+  "generadoEn": "2026-12-20T18:19:47.215Z",
   "paises": [
     {
       "pais": "Estados Unidos",
@@ -14,11 +14,11 @@
     {
       "pais": "Japón",
       "region": "Asia",
-      "total": 35,
+      "total": 36,
       "categorias": [
         "Endeudamiento público"
       ],
-      "ultimaNoticia": "2026-12-08T17:56:20.842Z"
+      "ultimaNoticia": "2026-12-20T18:12:32.991Z"
     },
     {
       "pais": "Francia",
@@ -43,7 +43,7 @@
     {
       "pais": "Global",
       "region": "Global",
-      "total": 10,
+      "total": 8,
       "categorias": [
         "Bancos centrales",
         "Riesgo sistémico",
