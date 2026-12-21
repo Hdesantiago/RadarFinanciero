@@ -1,13 +1,13 @@
 {
-  "generadoEn": "2026-12-20T18:19:47.216Z",
+  "generadoEn": "2026-12-21T00:38:31.042Z",
   "fuentes": [
     {
       "id": "gdelt",
       "nombre": "GDELT Project",
       "estado": "ok",
-      "registros": 1,
-      "errores": 15,
-      "ultimaRespuesta": "2026-12-20T18:19:45.718Z",
+      "registros": 0,
+      "errores": 16,
+      "ultimaRespuesta": "2026-12-21T00:38:29.968Z",
       "detalleErrores": [
         {
           "fuente": "gdelt",
@@ -21,18 +21,18 @@
         },
         {
           "fuente": "gdelt",
+          "tema": "deuda-japon",
+          "error": "fetch failed"
+        },
+        {
+          "fuente": "gdelt",
           "tema": "deficit-fiscal-europeo",
-          "error": "Unexpected token 'B', \"Boolean OR\"... is not valid JSON"
+          "error": "fetch failed"
         },
         {
           "fuente": "gdelt",
           "tema": "crisis-bancaria",
-          "error": "Unexpected token 'Q', \"Queries co\"... is not valid JSON"
-        },
-        {
-          "fuente": "gdelt",
-          "tema": "bonos-soberanos",
-          "error": "HTTP 429 Too Many Requests"
+          "error": "fetch failed"
         }
       ]
     },
@@ -41,28 +41,28 @@
       "nombre": "Reserva Federal de EE. UU.",
       "estado": "ok",
       "registros": 20,
-      "ultimaRespuesta": "2026-12-20T18:19:45.788Z"
+      "ultimaRespuesta": "2026-12-21T00:38:30.008Z"
     },
     {
       "id": "bce",
       "nombre": "Banco Central Europeo",
       "estado": "ok",
       "registros": 15,
-      "ultimaRespuesta": "2026-12-20T18:19:46.281Z"
+      "ultimaRespuesta": "2026-12-21T00:38:30.389Z"
     },
     {
       "id": "bis",
       "nombre": "Bank for International Settlements",
       "estado": "ok",
       "registros": 10,
-      "ultimaRespuesta": "2026-12-20T18:19:46.950Z"
+      "ultimaRespuesta": "2026-12-21T00:38:30.980Z"
     },
     {
       "id": "sec",
       "nombre": "Comisión de Bolsa y Valores de EE. UU. (SEC)",
       "estado": "ok",
       "registros": 25,
-      "ultimaRespuesta": "2026-12-20T18:19:47.186Z"
+      "ultimaRespuesta": "2026-12-21T00:38:31.014Z"
     }
   ]
 }
