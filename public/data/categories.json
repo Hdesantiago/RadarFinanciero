@@ -1,9 +1,9 @@
 {
-  "generadoEn": "2026-12-23T06:25:21.457Z",
+  "generadoEn": "2026-12-23T12:22:06.878Z",
   "categorias": [
     {
       "categoria": "Bancos centrales",
-      "total": 61
+      "total": 59
     },
     {
       "categoria": "Endeudamiento público",
@@ -14,15 +14,15 @@
       "total": 25
     },
     {
+      "categoria": "Finanzas corporativas",
+      "total": 2
+    },
+    {
       "categoria": "Riesgo sistémico",
       "total": 1
     },
     {
       "categoria": "Bonos soberanos",
-      "total": 1
-    },
-    {
-      "categoria": "Finanzas corporativas",
       "total": 1
     }
   ]
