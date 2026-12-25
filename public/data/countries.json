@@ -1,5 +1,5 @@
 {
-  "generadoEn": "2026-12-25T12:22:08.295Z",
+  "generadoEn": "2026-12-25T18:19:59.103Z",
   "paises": [
     {
       "pais": "Estados Unidos",
@@ -14,16 +14,16 @@
     {
       "pais": "Japón",
       "region": "Asia",
-      "total": 32,
+      "total": 37,
       "categorias": [
         "Endeudamiento público"
       ],
-      "ultimaNoticia": "2026-12-08T17:56:20.842Z"
+      "ultimaNoticia": "2026-12-25T18:13:04.573Z"
     },
     {
       "pais": "Zona euro",
       "region": "Zona euro",
-      "total": 28,
+      "total": 27,
       "categorias": [
         "Bancos centrales",
         "Bonos soberanos"
