@@ -1,5 +1,5 @@
 {
-  "generadoEn": "2026-12-26T00:32:14.977Z",
+  "generadoEn": "2026-12-26T06:21:54.177Z",
   "paises": [
     {
       "pais": "Estados Unidos",
@@ -14,11 +14,11 @@
     {
       "pais": "Japón",
       "region": "Asia",
-      "total": 37,
+      "total": 36,
       "categorias": [
         "Endeudamiento público"
       ],
-      "ultimaNoticia": "2026-12-25T18:13:04.573Z"
+      "ultimaNoticia": "2026-12-25T18:13:04.572Z"
     },
     {
       "pais": "Zona euro",
@@ -33,12 +33,12 @@
     {
       "pais": "Francia",
       "region": "Global",
-      "total": 19,
+      "total": 20,
       "categorias": [
         "Bancos centrales",
         "Endeudamiento público"
       ],
-      "ultimaNoticia": "2026-12-22T12:14:37.848Z"
+      "ultimaNoticia": "2026-12-26T06:15:52.671Z"
     },
     {
       "pais": "Global",
