@@ -1,5 +1,5 @@
 {
-  "generadoEn": "2026-12-28T06:31:14.425Z",
+  "generadoEn": "2026-12-28T12:22:17.291Z",
   "fuentes": [
     {
       "id": "gdelt",
@@ -7,7 +7,7 @@
       "estado": "ok",
       "registros": 0,
       "errores": 16,
-      "ultimaRespuesta": "2026-12-28T06:31:13.151Z",
+      "ultimaRespuesta": "2026-12-28T12:22:16.310Z",
       "detalleErrores": [
         {
           "fuente": "gdelt",
@@ -22,17 +22,17 @@
         {
           "fuente": "gdelt",
           "tema": "deuda-japon",
-          "error": "HTTP 429 Too Many Requests"
+          "error": "fetch failed"
         },
         {
           "fuente": "gdelt",
           "tema": "deficit-fiscal-europeo",
-          "error": "Unexpected token 'B', \"Boolean OR\"... is not valid JSON"
+          "error": "fetch failed"
         },
         {
           "fuente": "gdelt",
           "tema": "crisis-bancaria",
-          "error": "HTTP 429 Too Many Requests"
+          "error": "Unexpected token 'Q', \"Queries co\"... is not valid JSON"
         }
       ]
     },
@@ -41,28 +41,28 @@
       "nombre": "Reserva Federal de EE. UU.",
       "estado": "ok",
       "registros": 20,
-      "ultimaRespuesta": "2026-12-28T06:31:13.209Z"
+      "ultimaRespuesta": "2026-12-28T12:22:16.352Z"
     },
     {
       "id": "bce",
       "nombre": "Banco Central Europeo",
       "estado": "ok",
       "registros": 15,
-      "ultimaRespuesta": "2026-12-28T06:31:13.725Z"
+      "ultimaRespuesta": "2026-12-28T12:22:16.631Z"
     },
     {
       "id": "bis",
       "nombre": "Bank for International Settlements",
       "estado": "ok",
       "registros": 10,
-      "ultimaRespuesta": "2026-12-28T06:31:14.319Z"
+      "ultimaRespuesta": "2026-12-28T12:22:17.204Z"
     },
     {
       "id": "sec",
       "nombre": "Comisión de Bolsa y Valores de EE. UU. (SEC)",
       "estado": "ok",
       "registros": 25,
-      "ultimaRespuesta": "2026-12-28T06:31:14.386Z"
+      "ultimaRespuesta": "2026-12-28T12:22:17.253Z"
     }
   ]
 }

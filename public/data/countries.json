@@ -1,5 +1,5 @@
 {
-  "generadoEn": "2026-12-28T06:31:14.424Z",
+  "generadoEn": "2026-12-28T12:22:17.291Z",
   "paises": [
     {
       "pais": "Estados Unidos",
@@ -14,7 +14,7 @@
     {
       "pais": "Zona euro",
       "region": "Zona euro",
-      "total": 24,
+      "total": 23,
       "categorias": [
         "Bancos centrales",
         "Bonos soberanos"
