@@ -1,23 +1,18 @@
 {
-  "generadoEn": "2026-12-29T06:25:20.029Z",
+  "generadoEn": "2026-12-29T12:22:32.768Z",
   "fuentes": [
     {
       "id": "gdelt",
       "nombre": "GDELT Project",
       "estado": "ok",
-      "registros": 0,
-      "errores": 16,
-      "ultimaRespuesta": "2026-12-29T06:25:18.296Z",
+      "registros": 18,
+      "errores": 15,
+      "ultimaRespuesta": "2026-12-29T12:22:30.419Z",
       "detalleErrores": [
         {
           "fuente": "gdelt",
           "tema": "crisis-deuda-soberana",
-          "error": "fetch failed"
-        },
-        {
-          "fuente": "gdelt",
-          "tema": "deuda-francia",
-          "error": "fetch failed"
+          "error": "Unexpected token 'Q', \"Queries co\"... is not valid JSON"
         },
         {
           "fuente": "gdelt",
@@ -33,6 +28,11 @@
           "fuente": "gdelt",
           "tema": "crisis-bancaria",
           "error": "fetch failed"
+        },
+        {
+          "fuente": "gdelt",
+          "tema": "bonos-soberanos",
+          "error": "fetch failed"
         }
       ]
     },
@@ -41,28 +41,28 @@
       "nombre": "Reserva Federal de EE. UU.",
       "estado": "ok",
       "registros": 20,
-      "ultimaRespuesta": "2026-12-29T06:25:18.363Z"
+      "ultimaRespuesta": "2026-12-29T12:22:30.491Z"
     },
     {
       "id": "bce",
       "nombre": "Banco Central Europeo",
       "estado": "ok",
       "registros": 15,
-      "ultimaRespuesta": "2026-12-29T06:25:18.826Z"
+      "ultimaRespuesta": "2026-12-29T12:22:31.007Z"
     },
     {
       "id": "bis",
       "nombre": "Bank for International Settlements",
       "estado": "ok",
       "registros": 10,
-      "ultimaRespuesta": "2026-12-29T06:25:19.916Z"
+      "ultimaRespuesta": "2026-12-29T12:22:32.658Z"
     },
     {
       "id": "sec",
       "nombre": "Comisión de Bolsa y Valores de EE. UU. (SEC)",
       "estado": "ok",
       "registros": 25,
-      "ultimaRespuesta": "2026-12-29T06:25:19.998Z"
+      "ultimaRespuesta": "2026-12-29T12:22:32.728Z"
     }
   ]
 }
