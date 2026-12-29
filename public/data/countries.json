@@ -1,5 +1,5 @@
 {
-  "generadoEn": "2026-12-28T18:20:29.895Z",
+  "generadoEn": "2026-12-29T00:37:13.362Z",
   "paises": [
     {
       "pais": "Estados Unidos",
@@ -10,6 +10,15 @@
         "Regulación financiera"
       ],
       "ultimaNoticia": "2026-12-21T21:00:00.000Z"
+    },
+    {
+      "pais": "Japón",
+      "region": "Asia",
+      "total": 33,
+      "categorias": [
+        "Endeudamiento público"
+      ],
+      "ultimaNoticia": "2026-12-29T00:30:03.205Z"
     },
     {
       "pais": "Zona euro",
@@ -30,15 +39,6 @@
         "Endeudamiento público"
       ],
       "ultimaNoticia": "2026-12-27T18:11:48.002Z"
-    },
-    {
-      "pais": "Japón",
-      "region": "Asia",
-      "total": 19,
-      "categorias": [
-        "Endeudamiento público"
-      ],
-      "ultimaNoticia": "2026-12-25T18:13:04.572Z"
     },
     {
       "pais": "Global",
