@@ -1,5 +1,5 @@
 {
-  "generadoEn": "2026-12-31T06:25:45.149Z",
+  "generadoEn": "2026-12-31T12:21:39.970Z",
   "paises": [
     {
       "pais": "Francia",
@@ -33,7 +33,7 @@
     {
       "pais": "Zona euro",
       "region": "Zona euro",
-      "total": 21,
+      "total": 20,
       "categorias": [
         "Bancos centrales",
         "Bonos soberanos"
