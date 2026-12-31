@@ -1,6 +1,16 @@
 {
-  "generadoEn": "2026-12-31T12:21:39.970Z",
+  "generadoEn": "2026-12-31T18:19:43.764Z",
   "paises": [
+    {
+      "pais": "Japón",
+      "region": "Asia",
+      "total": 53,
+      "categorias": [
+        "Endeudamiento público",
+        "Bonos soberanos"
+      ],
+      "ultimaNoticia": "2026-12-31T18:12:33.649Z"
+    },
     {
       "pais": "Francia",
       "region": "Global",
@@ -20,15 +30,6 @@
         "Regulación financiera"
       ],
       "ultimaNoticia": "2026-12-30T19:00:00.000Z"
-    },
-    {
-      "pais": "Japón",
-      "region": "Asia",
-      "total": 43,
-      "categorias": [
-        "Endeudamiento público"
-      ],
-      "ultimaNoticia": "2026-12-31T00:25:12.104Z"
     },
     {
       "pais": "Zona euro",
