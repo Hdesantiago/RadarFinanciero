@@ -1,5 +1,5 @@
 {
-  "generadoEn": "2026-12-30T18:20:07.712Z",
+  "generadoEn": "2026-12-31T00:32:40.696Z",
   "paises": [
     {
       "pais": "Francia",
@@ -19,16 +19,16 @@
         "Bancos centrales",
         "Regulación financiera"
       ],
-      "ultimaNoticia": "2026-12-29T19:00:00.000Z"
+      "ultimaNoticia": "2026-12-30T19:00:00.000Z"
     },
     {
       "pais": "Japón",
       "region": "Asia",
-      "total": 42,
+      "total": 43,
       "categorias": [
         "Endeudamiento público"
       ],
-      "ultimaNoticia": "2026-12-30T18:12:53.030Z"
+      "ultimaNoticia": "2026-12-31T00:25:12.104Z"
     },
     {
       "pais": "Zona euro",
