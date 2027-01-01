@@ -1,5 +1,5 @@
 {
-  "generadoEn": "2027-01-01T00:36:43.009Z",
+  "generadoEn": "2027-01-01T14:50:31.371Z",
   "fuentes": [
     {
       "id": "gdelt",
@@ -7,12 +7,12 @@
       "estado": "ok",
       "registros": 25,
       "errores": 15,
-      "ultimaRespuesta": "2027-01-01T00:36:41.344Z",
+      "ultimaRespuesta": "2027-01-01T14:50:29.738Z",
       "detalleErrores": [
         {
           "fuente": "gdelt",
           "tema": "crisis-deuda-soberana",
-          "error": "HTTP 429 Too Many Requests"
+          "error": "Unexpected token 'Q', \"Queries co\"... is not valid JSON"
         },
         {
           "fuente": "gdelt",
@@ -22,7 +22,7 @@
         {
           "fuente": "gdelt",
           "tema": "deficit-fiscal-europeo",
-          "error": "HTTP 429 Too Many Requests"
+          "error": "Unexpected token 'B', \"Boolean OR\"... is not valid JSON"
         },
         {
           "fuente": "gdelt",
@@ -41,28 +41,28 @@
       "nombre": "Reserva Federal de EE. UU.",
       "estado": "ok",
       "registros": 20,
-      "ultimaRespuesta": "2027-01-01T00:36:41.431Z"
+      "ultimaRespuesta": "2027-01-01T14:50:29.803Z"
     },
     {
       "id": "bce",
       "nombre": "Banco Central Europeo",
       "estado": "ok",
       "registros": 15,
-      "ultimaRespuesta": "2027-01-01T00:36:42.072Z"
+      "ultimaRespuesta": "2027-01-01T14:50:30.444Z"
     },
     {
       "id": "bis",
       "nombre": "Bank for International Settlements",
       "estado": "ok",
       "registros": 10,
-      "ultimaRespuesta": "2027-01-01T00:36:42.835Z"
+      "ultimaRespuesta": "2027-01-01T14:50:31.129Z"
     },
     {
       "id": "sec",
       "nombre": "Comisión de Bolsa y Valores de EE. UU. (SEC)",
       "estado": "ok",
       "registros": 25,
-      "ultimaRespuesta": "2027-01-01T00:36:42.960Z"
+      "ultimaRespuesta": "2027-01-01T14:50:31.336Z"
     }
   ]
 }
