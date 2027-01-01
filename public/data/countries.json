@@ -1,25 +1,25 @@
 {
-  "generadoEn": "2026-12-31T18:19:43.764Z",
+  "generadoEn": "2027-01-01T00:36:43.008Z",
   "paises": [
+    {
+      "pais": "Francia",
+      "region": "Global",
+      "total": 77,
+      "categorias": [
+        "Bancos centrales",
+        "Endeudamiento público"
+      ],
+      "ultimaNoticia": "2027-01-01T00:28:19.783Z"
+    },
     {
       "pais": "Japón",
       "region": "Asia",
-      "total": 53,
+      "total": 51,
       "categorias": [
         "Endeudamiento público",
         "Bonos soberanos"
       ],
       "ultimaNoticia": "2026-12-31T18:12:33.649Z"
-    },
-    {
-      "pais": "Francia",
-      "region": "Global",
-      "total": 52,
-      "categorias": [
-        "Bancos centrales",
-        "Endeudamiento público"
-      ],
-      "ultimaNoticia": "2026-12-30T12:14:16.128Z"
     },
     {
       "pais": "Estados Unidos",
