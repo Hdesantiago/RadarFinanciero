@@ -1,10 +1,10 @@
 {
-  "generadoEn": "2027-01-02T05:38:22.907Z",
+  "generadoEn": "2027-01-02T13:26:27.112Z",
   "paises": [
     {
       "pais": "Francia",
       "region": "Global",
-      "total": 94,
+      "total": 92,
       "categorias": [
         "Bancos centrales",
         "Endeudamiento público"
@@ -14,7 +14,7 @@
     {
       "pais": "Japón",
       "region": "Asia",
-      "total": 64,
+      "total": 59,
       "categorias": [
         "Endeudamiento público",
         "Bonos soberanos"
